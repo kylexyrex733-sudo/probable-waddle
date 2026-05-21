@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drum Pro Store</title>
+    <style>
+        body { font-family: sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; }
+        .card img { width: 100%; height: 150px; object-fit: cover; border-radius: 4px; }
+        button { background: #e74c3c; color: white; border: none; padding: 10px; width: 100%; cursor: pointer; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <header style="text-align: center;"><h1>Drum Pro Store</h1></header>
+    <div id="shop" class="grid"></div>
+
+    <script>
+        const products = [
+            { name: "Snare Drum 1", price: "$199", img: "https://via.placeholder.com/150" },
+            { name: "Snare Drum 2", price: "$210", img: "https://via.placeholder.com/150" },
+            { name: "Bass Drum 3", price: "$350", img: "https://via.placeholder.com/150" },
+            { name: "Bass Drum 4", price: "$360", img: "https://via.placeholder.com/150" },
+            { name: "Tom Drum 5", price: "$120", img: "https://via.placeholder.com/150" },
+            { name: "Tom Drum 6", price: "$125", img: "https://via.placeholder.com/150" },
+            { name: "Floor Tom 7", price: "$180", img: "https://via.placeholder.com/150" },
+            { name: "Floor Tom 8", price: "$190", img: "https://via.placeholder.com/150" },
+            { name: "Hi-Hat 9", price: "$220", img: "https://via.placeholder.com/150" },
+            { name: "Hi-Hat 10", price: "$230", img: "https://via.placeholder.com/150" },
+            { name: "Crash Cymbal 11", price: "$150", img: "https://via.placeholder.com/150" },
+            { name: "Crash Cymbal 12", price: "$160", img: "https://via.placeholder.com/150" },
+            { name: "Ride Cymbal 13", price: "$200", img: "https://via.placeholder.com/150" },
+            { name: "Ride Cymbal 14", price: "$210", img: "https://via.placeholder.com/150" },
+            { name: "Splash Cymbal 15", price: "$80", img: "https://via.placeholder.com/150" },
+            { name: "Splash Cymbal 16", price: "$85", img: "https://via.placeholder.com/150" },
+            { name: "China Cymbal 17", price: "$140", img: "https://via.placeholder.com/150" },
+            { name: "China Cymbal 18", price: "$145", img: "https://via.placeholder.com/150" },
+            { name: "Double Pedal 19", price: "$300", img: "https://via.placeholder.com/150" },
+            { name: "Single Pedal 20", price: "$150", img: "https://via.placeholder.com/150" },
+            { name: "Drum Throne 21", price: "$100", img: "https://via.placeholder.com/150" },
+            { name: "Drum Throne 22", price: "$110", img: "https://via.placeholder.com/150" },
+            { name: "Drum Sticks A 23", price: "$10", img: "https://via.placeholder.com/150" },
+            { name: "Drum Sticks B 24", price: "$12", img: "https://via.placeholder.com/150" },
+            { name: "Snare Stand 25", price: "$60", img: "https://via.placeholder.com/150" },
+            { name: "Cymbal Stand 26", price: "$70", img: "https://via.placeholder.com/150" },
+            { name: "Cowbell 27", price: "$30", img: "https://via.placeholder.com/150" },
+            { name: "Woodblock 28", price: "$25", img: "https://via.placeholder.com/150" },
+            { name: "Tambourine 29", price: "$35", img: "https://via.placeholder.com/150" },
+            { name: "Drum Key 30", price: "$5", img: "https://via.placeholder.com/150" },
+            { name: "Practice Pad 31", price: "$40", img: "https://via.placeholder
